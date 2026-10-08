@@ -5,4 +5,5 @@ export interface StageRequest {
   color: string;
   wipLimit: number | null;
   isIrreversible: boolean;
+  isActive: boolean;
 }
